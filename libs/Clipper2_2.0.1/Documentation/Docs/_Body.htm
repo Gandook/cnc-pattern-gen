@@ -1,0 +1,48 @@
+<html>
+<head>
+  <title>Clipper2 - Polygon Clipping, Offsetting &amp; Triangulating</title><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../Menu/menu.js"></script><script type="text/javascript" src="../CodeScripts/bootstrap.js"></script>
+</head>
+<body onload="OnLoadEvent()">
+  <div class="menu" id="menu" onmouseleave="OnMouseLeaveEvent()"><span class="ancestor active">Index</span><a href="./Overview.htm">Overview</a><span class="submenu_owner" onmouseover="onSubmenuPopup(this)"><span class="submenu_heading">Units</span>
+      <div class="submenu_background"><a href="./Units/Clipper/_Body.htm">Clipper</a><a href="./Units/Clipper.Core/_Body.htm">Clipper.Core</a><a href="./Units/Clipper.Engine/_Body.htm">Clipper.Engine</a><a href="./Units/Clipper.Export/_Body.htm">Clipper.Export</a><a href="./Units/Clipper.Minkowski/_Body.htm">Clipper.Minkowski</a><a href="./Units/Clipper.Offset/_Body.htm">Clipper.Offset</a><a href="./Units/Clipper.RectClip/_Body.htm">Clipper.RectClip</a><a href="./Units/Clipper.Triangulation/_Body.htm">Clipper.Triangulation</a>
+      </div></span><a href="./Robustness.htm">Robustness</a><a href="./USINGZ.htm">USINGZ</a><a href="./FAQ.htm">FAQ</a><a href="./Trigonometry.htm">Trigonometry</a><a class="icon_container" id="icon_container" href="javascript:void(0)" onclick="hamburger()"><img id="menu_icon" src="../Menu/hamburger.svg"></a>
+  </div><br><br>
+
+  <h1>Clipper2 - Polygon Clipping, Offsetting &amp; Triangulating</h1>
+  <p> Developer: Angus Johnson<br> Copyright &#169; 2010-2025<br> <a href="https://github.com/AngusJohnson/Clipper2"><b>Download from GitHub</b></a><br><br> </p>
+  <div class="autoTblContainer">
+    <div class="autoTbl">
+      <div><b>Units</b>
+      </div>
+      <div><span><a href="Units/Clipper/_Body.htm">Clipper</a></span><span><a href="Units/Clipper.Core/_Body.htm">Clipper.Core</a></span><span><a href="Units/Clipper.Engine/_Body.htm">Clipper.Engine</a></span><span><a href="Units/Clipper.Export/_Body.htm">Clipper.Export</a></span><span><a href="Units/Clipper.Minkowski/_Body.htm">Clipper.Minkowski</a></span><span><a href="Units/Clipper.Offset/_Body.htm">Clipper.Offset</a></span><span><a href="Units/Clipper.RectClip/_Body.htm">Clipper.RectClip</a></span><span><a href="Units/Clipper.Triangulation/_Body.htm">Clipper.Triangulation</a></span>
+      </div>
+    </div>
+  </div>
+  <div class="autoTblContainer">
+    <div class="autoTbl">
+      <div><b>Classes</b>
+      </div>
+      <div><span><a href="Units/Clipper.Engine/Classes/Clipper64/_Body.htm">Clipper64</a></span><span><a href="Units/Clipper.Engine/Classes/ClipperD/_Body.htm">ClipperD</a></span><span><a href="Units/Clipper.Offset/Classes/ClipperOffset/_Body.htm">ClipperOffset</a></span><span><a href="Units/Clipper.Engine/Classes/PolyPath64/_Body.htm">PolyPath64</a></span><span><a href="Units/Clipper.Engine/Classes/PolyPathD/_Body.htm">PolyPathD</a></span><span><a href="Units/Clipper.Engine/Classes/PolyTree64/_Body.htm">PolyTree64</a></span><span><a href="Units/Clipper.Engine/Classes/PolyTreeD/_Body.htm">PolyTreeD</a></span>
+      </div>
+    </div>
+  </div>
+  <div class="autoTblContainer">
+    <div class="autoTbl">
+      <div><b>Data types and structure definitions</b>
+      </div>
+      <div><span><a href="Units/Clipper/Types/ClipType.htm">ClipType</a></span><span><a href="Units/Clipper/Types/EndType.htm">EndType</a></span><span><a href="Units/Clipper/Types/FillRule.htm">FillRule</a></span><span><a href="Units/Clipper/Types/JoinType.htm">JoinType</a></span><span><a href="Units/Clipper/Types/Path64.htm">Path64</a></span><span><a href="Units/Clipper/Types/PathD.htm">PathD</a></span><span><a href="Units/Clipper/Types/Paths64.htm">Paths64</a></span><span><a href="Units/Clipper/Types/PathsD.htm">PathsD</a></span><span><a href="Units/Clipper/Types/Point64.htm">Point64</a></span><span><a href="Units/Clipper/Types/PointD.htm">PointD</a></span><span><a href="Units/Clipper/Types/PointInPolygonResult.htm">PointInPolygonResult</a></span><span><a href="Units/Clipper/Types/Rect64.htm">Rect64</a></span><span><a href="Units/Clipper/Types/RectD.htm">RectD</a></span><span><a href="Units/Clipper/Types/TriangulateResult.htm">TriangulateResult</a></span><span><a href="Units/Clipper/Types/ZCallback64.htm">ZCallback64</a></span><span><a href="Units/Clipper/Types/ZCallbackD.htm">ZCallbackD</a></span>
+      </div>
+    </div>
+  </div>
+  <div class="autoTblContainer">
+    <div class="autoTbl">
+      <div><b>Static Functions</b>
+      </div>
+      <div><span><a href="Units/Clipper/Functions/Area.htm">Area</a></span><span><a href="Units/Clipper/Functions/BooleanOp.htm">BooleanOp</a></span><span><a href="Units/Clipper/Functions/Difference.htm">Difference</a></span><span><a href="Units/Clipper/Functions/InflatePaths.htm">InflatePaths</a></span><span><a href="Units/Clipper/Functions/Intersect.htm">Intersect</a></span><span><a href="Units/Clipper/Functions/IsPositive.htm">IsPositive</a></span><span><a href="Units/Clipper/Functions/MakePath.htm">MakePath</a></span><span><a href="Units/Clipper/Functions/MinkowskiDiff.htm">MinkowskiDiff</a></span><span><a href="Units/Clipper/Functions/MinkowskiSum.htm">MinkowskiSum</a></span><span><a href="Units/Clipper/Functions/PointInPolygon.htm">PointInPolygon</a></span><span><a href="Units/Clipper/Functions/PolyTreeToPaths64.htm">PolyTreeToPaths64</a></span><span><a href="Units/Clipper/Functions/PolyTreeToPathsD.htm">PolyTreeToPathsD</a></span><span><a href="Units/Clipper/Functions/RectClip.htm">RectClip</a></span><span><a href="Units/Clipper/Functions/RectClipLines.htm">RectClipLines</a></span><span><a href="Units/Clipper/Functions/ReversePath.htm">ReversePath</a></span><span><a href="Units/Clipper/Functions/SimplifyPaths.htm">SimplifyPaths</a></span><span><a href="Units/Clipper/Functions/TranslatePath.htm">TranslatePath</a></span><span><a href="Units/Clipper/Functions/Triangulate.htm">Triangulate</a></span><span><a href="Units/Clipper/Functions/TrimCollinear.htm">TrimCollinear</a></span><span><a href="Units/Clipper/Functions/Union.htm">Union</a></span><span><a href="Units/Clipper/Functions/XOR.htm">XOR</a></span>
+      </div>
+    </div>
+  </div>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

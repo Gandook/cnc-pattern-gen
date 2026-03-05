@@ -1,0 +1,141 @@
+<html>
+
+<head>
+
+  <title>InflatePaths</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">InflatePaths</span>
+  </div><br><br>
+
+  <h1>InflatePaths</h1>
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> InflatePaths(<b>const</b> paths: TPaths64; delta: Double;<br><span class="Language">&nbsp;</span>jt: TJoinType; et: TEndType; MiterLimit: double): TPaths64;</p>
+
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> InflatePaths(<b>const</b> paths: TPathsD; delta: Double;<br><span class="Language">&nbsp;</span>jt: TJoinType; et: TEndType; miterLimit: double; precision: integer): TPathsD;</p>
+<br class="half">
+
+  <p class="Decl"><span class="Language"> C++</span>Paths64 InflatePaths(<b>const</b> Paths64& paths, <b>double</b> delta,<br><span class="Language">&nbsp;</span><a href="../Types/JoinType.htm"><b>JoinType</b></a> join_type, <a href="../Types/EndType.htm"><b>EndType</b></a> end_type, <br><span class="Language">&nbsp;</span><b>double</b> miter_limit = 2.0, <b>double</b> arc_tolerance = 0.0);</p>
+
+  <p class="Decl"><span class="Language"> C++</span>PathsD InflatePaths(<b>const</b> PathsD& paths, <b>double</b> delta,<br><span class="Language">&nbsp;</span>JoinType join_type, EndType end_type, <b>double</b> miter_limit = 2.0, <br><span class="Language">&nbsp;</span>int precision = 2, <b>double</b> arc_tolerance = 0.0);</p>
+<br class="half">
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> Paths64 InflatePaths(Paths64 paths, <b>double</b> delta,<br><span class="Language">&nbsp;</span>JoinType joinType, EndType endType, <br><span class="Language">&nbsp;</span><b>double</b> miterLimit, <b>double</b> arcTolerance = 0.0);</p>
+
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> PathsD InflatePaths(PathsD paths, <b>double</b> delta,<br><span class="Language">&nbsp;</span>JoinType joinType, EndType endType, <br><span class="Language">&nbsp;</span><b>double</b> miterLimit, int precision = 2, <b>double</b> arcTolerance = 0.0);</p><br class="half">
+
+  <p>These functions encapsulate most of the features of <a href="../../Clipper.Offset/Classes/ClipperOffset/_Body.htm"><b>ClipperOffset</b></a>, the class that performs both polygon and open path offsetting. (And it's important to understand the <a href="../../Clipper.Offset/Classes/ClipperOffset/_Body.htm#notes"><b>notes</b></a> pertaining to offsetting too.)<br><br> 
+    <table>
+
+      <tr>
+        <th style="padding:2px">Parameter</th>
+        <th style="padding:2px">Explanation</th>
+      </tr>
+
+      <tr>
+        <td>paths
+        </td>
+        <td>A <a href="../Types/Paths64.htm"><b>Paths64</b></a> or <a href="../Types/PathsD.htm"><b>PathsD</b></a> object that is to undergo offsetting.
+        </td>
+      </tr>
+
+      <tr>
+        <td>delta
+        </td>
+        <td>The amount <span class="monobold">paths</span> are to be offset.
+        </td>
+      </tr>
+
+      <tr>
+        <td>joinType
+        </td>
+        <td>See <a href="../Types/JoinType.htm"><b>JoinType</b></a>.
+        </td>
+      </tr>
+
+      <tr>
+        <td>endType
+        </td>
+        <td>See <a href="../Types/EndType.htm"><b>EndType</b></a>.
+        </td>
+      </tr>
+
+      <tr>
+        <td>miterLimit
+        </td>
+        <td>See <a href="../../Clipper.Offset/Classes/ClipperOffset/Properties/MiterLimit.htm"><b>ClipperOffset.MiterLimit</b></a>.
+        </td>
+      </tr>
+
+      <tr>
+        <td>precision
+        </td>
+        <td>The number of decimal places of precision to consider when <span class="monobold">paths</span> is type <span class="monobold">PathsD</span>. (Maximum is 8 decimal places)
+        </td>
+      </tr>
+
+      <tr>
+        <td>arcTolerance
+        </td>
+        <td>See <a href="../../Clipper.Offset/Classes/ClipperOffset/Properties/ArcTolerance.htm"><b>ClipperOffset.ArcTolerance</b></a>.
+        </td>
+      </tr>
+
+    </table> </p>
+  <p> <br> 
+    <div class="pseudoTbl">
+
+      <pre class="brush: cpp;">
+#include "clipper2/clipper.h"  
+...
+using namespace Clipper2Lib;
+
+int main()
+{
+  PathsD polyline, solution;
+  polyline.push_back(MakePathD({100,100, 1500,100, 100,1500, 1500,1500}));
+  // offset polyline
+  solution = InflatePaths(polyline, 200, JoinType::Miter, EndType::Square);
+
+  //draw polyline and inflated solution
+}
+      </pre>
+
+    </div> </p>
+  <p class="Body"> <img src="../../../../Images/offset2.svg" alt="" width="310" height="314" border="0"> </p>
+  <p> <br> 
+    <div class="pseudoTbl">
+
+      <pre class="brush: cpp;">
+#include "clipper2/clipper.h"  
+...
+using namespace Clipper2Lib;
+
+int main()
+{
+  PathsD polygon, solution; 
+  // add outer polygon contour
+  polygon.push_back(Ellipse(RectD(100, 100, 1500, 1500)));
+  // add inner "hole" contour
+  PathD p = Ellipse(RectD(400, 400, 1200, 1200));
+  std::reverse(p.begin(), p.end());
+  polygon.push_back(p);
+
+  // offset polygon
+  solution = InflatePaths(polygon, 100, JoinType::Round, EndType::Polygon);
+  
+  //draw polygon and inflated solution
+}
+      </pre>
+
+    </div> </p>
+  <p class="Body"> <img src="../../../../Images/offset1.svg" alt="" width="310" height="314" border="0"> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../Clipper.Offset/Classes/ClipperOffset/_Body.htm">ClipperOffset</a>, <a href="../../Clipper.Offset/Classes/ClipperOffset/Properties/ArcTolerance.htm">ClipperOffset.ArcTolerance</a>, <a href="../../Clipper.Offset/Classes/ClipperOffset/Properties/MiterLimit.htm">ClipperOffset.MiterLimit</a>, <a href="../Types/EndType.htm">EndType</a>, <a href="../Types/JoinType.htm">JoinType</a>, <a href="../Types/Paths64.htm">Paths64</a>, <a href="../Types/PathsD.htm">PathsD</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

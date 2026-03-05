@@ -1,0 +1,47 @@
+<html>
+
+<head>
+
+  <title>BooleanOp</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">BooleanOp</span>
+  </div><br><br>
+
+  <h1>BooleanOp</h1>
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> BooleanOp(clipType: TClipType; fillRule: TFillRule;<br><span class="Language">&nbsp;</span><b>const</b> subjects, clips: TPaths64): TPaths64;</p>
+
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> BooleanOp(clipType: TClipType; fillRule: TFillRule;<br><span class="Language">&nbsp;</span><b>const</b> subjects, clips: TPathsD; precision: integer): TPathsD;</p>
+
+  <p class="Decl"><span class="Language">Delphi</span><b>procedure</b> BooleanOp(clipType: TClipType; fillRule: TFillRule;<br><span class="Language">&nbsp;</span><b>const</b> subjects, clips: TPaths64; polytree: TPolyTree64);</p>
+
+  <p class="Decl"><span class="Language">Delphi</span><b>procedure</b> BooleanOp(clipType: TClipType; fillRule: TFillRule;<br><span class="Language">&nbsp;</span><b>const</b> subjects, clips: TPathsD; polytree: TPolyTreeD; precision: integer);</p>
+<br class="half">
+  <p class="Decl"><span class="Language"> C++</span>Paths64 BooleanOp(ClipType cliptype, FillRule fillrule,<br><span class="Language">&nbsp;</span><b>const</b> Paths64& subjects, const Paths64& clips);</p>
+
+  <p class="Decl"><span class="Language"> C++</span>PathsD BooleanOp(ClipType cliptype, FillRule fillrule,<br><span class="Language">&nbsp;</span><b>const</b> PathsD& subjects, const PathsD& clips, int precision);</p>
+
+  <p class="Decl"><span class="Language"> C++</span>void BooleanOp(ClipType clipType, FillRule fillRule,<br><span class="Language">&nbsp;</span><b>const</b> Paths64& subject, <b>const</b> Paths64& clip, PolyTree64& solution);</p>
+
+  <p class="Decl"><span class="Language"> C++</span>void BooleanOp(ClipType clipType, FillRule fillRule,<br><span class="Language">&nbsp;</span><b>const</b> PathsD& subject, <b>const</b> PathsD& clip, PolyTreeD& solution, int precision);</p>
+<br class="half">
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> Paths64 BooleanOp(ClipType clipType, FillRule fillRule,<br><span class="Language">&nbsp;</span>Paths64 subject, Paths64 clip);</p>
+
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> PathsD BooleanOp(ClipType clipType, FillRule fillRule,<br><span class="Language">&nbsp;</span>PathsD subject, PathsD clip, int precision);</p>
+
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> void BooleanOp(ClipType clipType, FillRule fillRule,<br><span class="Language">&nbsp;</span>Paths64 subject, Paths64 clip, PolyTree64 solution);</p>
+
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> void BooleanOp(ClipType clipType, FillRule fillRule,<br><span class="Language">&nbsp;</span>PathsD subject, PathsD clip, PolyTreeD solution, int precision);</p>
+<br class="half">
+  <p> This function is a generic alternative to the <a href="./Intersect.htm"><b>Intersect</b></a>, <a href="./Difference.htm"><b>Difference</b></a>, <a href="./Union.htm"><b>Union</b></a> and <a href="./XOR.htm"><b>XOR</b></a> functions.<br><br> When using floating point types, the <span class="monobold2">precision</span> parameter indicated the desired coordinate precision (up to 8 decimal places).</p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="Difference.htm">Difference</a>, <a href="Intersect.htm">Intersect</a>, <a href="Union.htm">Union</a>, <a href="XOR.htm">XOR</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

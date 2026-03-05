@@ -1,0 +1,62 @@
+<html>
+
+<head>
+
+  <title>Triangulate</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">Triangulate</span>
+  </div><br><br>
+
+  <h1>Triangulate</h1>
+  <p class="Decl"><span class="Language"> C++</span><a href="../Types/TriangulateResult.htm"><b>TriangulateResult</b></a> Triangulate(<b>const</b> Paths64& subject, Paths64& solution, <b>bool</b> useDelaunay = true);</p>
+
+  <p class="Decl"><span class="Language"> C++</span><a href="../Types/TriangulateResult.htm"><b>TriangulateResult</b></a> Triangulate(<b>const</b> PathsD& subject, <b>int</b> decPlaces, PathsD& solution, <b>bool</b> useDelaunay = true);</p>
+<br class="half">
+  <p class="Decl"><span class="Language"> C#&nbsp;</span><b>public static</b> <a href="../Types/TriangulateResult.htm"><b>TriangulateResult</b></a> Triangulate(Paths64 subject, Paths64 solution, <b>bool</b> useDelaunay = true);</p>
+
+  <p class="Decl"><span class="Language"> C#&nbsp;</span><b>public static</b> <a href="../Types/TriangulateResult.htm"><b>TriangulateResult</b></a> Triangulate(PathsD subject, int decimalPrec, PathsD solution, <b>bool</b> useDelaunay = true);</p>
+<br class="half">
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> Intersect(<b>const</b> subjects: TPaths64; <b>out</b> solution: TPaths64; useDelaunay: Boolean = true): <a href="../Types/TriangulateResult.htm"><b>TriangulateResult</b></a>;</p>
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> Intersect(<b>const</b> subjects: TPathsD; decPrecision: integer; <b>out</b> solution: TPathsD; useDelaunay: Boolean = true): <a href="../Types/TriangulateResult.htm"><b>TriangulateResult</b></a>;</p>
+  <p>This function <a href="https://en.wikipedia.org/wiki/Polygon_triangulation"><b>Triangulates</b></a> <span class="monobold">subject</span> polygons. By default, the algorithm performs <a href="https://en.wikipedia.org/wiki/Constrained_Delaunay_triangulation"><b>Constrained Delaunay Triangulation</b></a>, but the function can also produce simpler triangles that avoids the overhead of Delaunay compliance.<br><br> While polygons in <i>clipping</i> operations may intersect and even self-intersect, <span class="monobold">subject</span> polygons passed to this function <b>must not intersect</b>, either with other polygons or through self-intersections. If intersections are possible in <span class="monobold">subject</span> polygons, these must be removed (eg. via a <a href="./Union.htm"><b>Union</b></a> operation) before performing Triangulation, otherwise the function will fail. </p>
+  <p> <br> 
+    <div class="pseudoTbl">
+      <div>C++ Example:
+      </div>
+
+      <pre class="brush: cpp;">
+ SvgReader sr = SvgReader(folder + "coral3.svg"); 
+ PathsD subject = sr.paths; 
+ Triangulate(subject, 0, sol, true); 
+ DisplaySolution("coral3_t.svg", sol, multicolor);
+      </pre>
+
+    </div> </p>
+  <p> 
+    <div class="pseudoTbl">
+      <div>C# Example:
+      </div>
+
+      <pre class="brush: csharp;">
+ string TestFile = "coral3.svg"; 
+ srcFile = svgFolder + TestFile; 
+ SvgReader sr = new(srcFile); 
+ PathsD pp = sr.Paths; 
+ if (Clipper.Triangulate(pp, 0, out solution) == TriangulateResult.success)  
+   Display(solution, tmpFolder + TestFile);
+      </pre>
+
+    </div> </p>
+  <p> <img src="../../../../Images/coral3.svg" alt="" border="0">&nbsp;&nbsp; <img src="../../../../Images/coral3_t.svg" alt="" border="0"> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="Union.htm">Union</a>, <a href="../Types/TriangulateResult.htm">TriangulateResult</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

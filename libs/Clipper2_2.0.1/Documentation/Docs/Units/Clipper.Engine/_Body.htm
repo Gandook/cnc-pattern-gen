@@ -1,0 +1,33 @@
+<html>
+<head>
+  <title>Clipper.Engine</title><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../Menu/menu.js"></script><script type="text/javascript" src="../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../_Body.htm">Index</a><span class="submenu_owner" onmouseover="onSubmenuPopup(this)"><span class="submenu_heading">Units</span>
+      <div class="submenu_background"><a href="../../Units/Clipper/_Body.htm">Clipper</a><a href="../../Units/Clipper.Core/_Body.htm">Clipper.Core</a><a href="../../Units/Clipper.Engine/_Body.htm">Clipper.Engine</a><a href="../../Units/Clipper.Export/_Body.htm">Clipper.Export</a><a href="../../Units/Clipper.Minkowski/_Body.htm">Clipper.Minkowski</a><a href="../../Units/Clipper.Offset/_Body.htm">Clipper.Offset</a><a href="../../Units/Clipper.RectClip/_Body.htm">Clipper.RectClip</a><a href="../../Units/Clipper.Triangulation/_Body.htm">Clipper.Triangulation</a>
+      </div></span><span class="active">Clipper.Engine</span><a class="icon_container" id="icon_container" href="javascript:void(0)" onclick="hamburger()"><img id="menu_icon" src="../Menu/hamburger.svg"></a>
+  </div><br><br>
+
+  <h1>Clipper.Engine</h1>
+  <p> To accommodate clipping paths with integer or floating point coordinates, the <b>Clipper2 Library</b> supports two simple <a href="https://www.angusj.com/clipper2/Docs/Overview.htm#terminology"><b>path</b></a> structures (ie <a href="../Clipper/Types/Paths64.htm"><b>Paths64</b></a> and <a href="../Clipper/Types/PathsD.htm"><b>PathsD</b></a>). And likewise, there are two clipping classes <a href="./Classes/Clipper64/_Body.htm"><b>Clipper64</b></a> and <a href="./Classes/ClipperD/_Body.htm"><b>ClipperD</b></a> that accommodate these two path types. Nevertheless it's important to note that <b>PathsD</b> paths will be converted to and from <b>Paths64</b> paths during clipping, since all clipping is performed internally on <b>Paths64</b> structures (see <a href="../../Robustness.htm"><b>Robustness</b></a>).<br><br> The <a href="./Classes/PolyTree64/_Body.htm"><b>PolyTree64</b></a> and <a href="./Classes/PolyTreeD/_Body.htm"><b>PolyTreeD</b></a> classes are read-only data structures. These structures are alternatives to <b>Paths64</b> and <b>PathsD</b> to receive polygon clipping solutions. Their more complex tree structure exposes polygon ownership (ie which outer polygon contours contain holes and which holes contain other polygons etcetera, to any level of nesting). However, building <b>Polytree</b> objects does require more processing and reduces clipping performance by about 5-10%.<br><br> Finally, for most clipping operations you won't need to use the <b>Clipper64</b> and <b>ClipperD</b> classes directly. The clipping functions in the <a href="../Clipper/_Body.htm"><b>Clipper</b></a> unit (eg <a href="../Clipper/Functions/Intersect.htm"><b>Intersect</b></a>) nicely hide the mechanics of using these classes. Nevertheless you may need to use these classes directly for some clipping tasks (eg. when clipping open paths). </p>
+  <h2 id="Auto-Contents">Contents</h2>
+  <div class="autoTblContainer">
+    <div class="autoTbl">
+      <div><b>Classes</b>
+      </div>
+      <div><span><a href="Classes/Clipper64/_Body.htm">Clipper64</a></span>
+<span><a href="Classes/ClipperD/_Body.htm">ClipperD</a></span>
+<span><a href="Classes/PolyPath64/_Body.htm">PolyPath64</a></span>
+<span><a href="Classes/PolyPathD/_Body.htm">PolyPathD</a></span>
+<span><a href="Classes/PolyTree64/_Body.htm">PolyTree64</a></span>
+<span><a href="Classes/PolyTreeD/_Body.htm">PolyTreeD</a></span>
+
+      </div><br>
+    </div>
+  </div>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../Robustness.htm">Robustness</a>, <a href="Classes/Clipper64/_Body.htm">Clipper64</a>, <a href="Classes/ClipperD/_Body.htm">ClipperD</a>, <a href="Classes/PolyTree64/_Body.htm">PolyTree64</a>, <a href="Classes/PolyTreeD/_Body.htm">PolyTreeD</a>, <a href="../Clipper/_Body.htm">Clipper</a>, <a href="../Clipper/Functions/Intersect.htm">Intersect</a>, <a href="../Clipper/Types/Paths64.htm">Paths64</a>, <a href="../Clipper/Types/PathsD.htm">PathsD</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

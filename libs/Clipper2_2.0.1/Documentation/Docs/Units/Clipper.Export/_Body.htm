@@ -1,0 +1,46 @@
+<html>
+
+<head>
+
+  <title>Clipper.Export</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../Menu/menu.js"></script><script type="text/javascript" src="../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../_Body.htm">Index</a><span class="submenu_owner" onmouseover="onSubmenuPopup(this)"><span class="submenu_heading">Units</span>
+      <div class="submenu_background"><a href="../../Units/Clipper/_Body.htm">Clipper</a><a href="../../Units/Clipper.Core/_Body.htm">Clipper.Core</a><a href="../../Units/Clipper.Engine/_Body.htm">Clipper.Engine</a><a href="../../Units/Clipper.Export/_Body.htm">Clipper.Export</a><a href="../../Units/Clipper.Minkowski/_Body.htm">Clipper.Minkowski</a><a href="../../Units/Clipper.Offset/_Body.htm">Clipper.Offset</a><a href="../../Units/Clipper.RectClip/_Body.htm">Clipper.RectClip</a><a href="../../Units/Clipper.Triangulation/_Body.htm">Clipper.Triangulation</a>
+      </div></span><span class="active">Clipper.Export</span><a class="icon_container" id="icon_container" href="javascript:void(0)" onclick="hamburger()"><img id="menu_icon" src="../Menu/hamburger.svg"></a>
+  </div><br><br>
+
+  <h1>Clipper.Export</h1><br>
+
+  <p> This <b>C++</b> unit contains the code that exports the Clipper library's functions via shared object files (.DLL or .so). To ensure that these functions can be accessed by any programming language, the exported path structures are simple C style arrays (of type <span class="monobold">int64_t</span> and <span class="monobold">double</span>). For details, see the extensive comments embedded in the <a href="https://github.com/AngusJohnson/Clipper2/blob/main/CPP/Clipper2Lib/include/clipper2/clipper.export.h"><b>clipper.export.h</b></a> file.<br><br> The library also contains C++ code that creates a Windows DLL file, and several sample applications written in C# and Delphi that demonstrate accessing the DLL's functions from other languages.<br><br> 
+    <h3>Exported functions:</h3> 
+    <ul>
+      <li>Version</li>
+      <li>BooleanOp64 (<span class="monobold">int64_t</span> array parameters)</li>
+      <li>BooleanOpD (<span class="monobold">double</span> array parameters)</li>
+      <li>BooleanOp_PolyTree64</li>
+      <li>BooleanOp_PolyTreeD</li>
+      <li>InflatePaths64</li>
+      <li>InflatePathsD</li>
+      <li>RectClip64</li>
+      <li>RectClipD</li>
+      <li>RectClipLines64</li>
+      <li>RectClipLinesD</li>
+      <li>DisposeExportedCPath64</li>
+      <li>DisposeExportedCPathD</li>
+      <li>DisposeExportedCPaths64</li>
+      <li>DisposeExportedCPathsD</li>
+      <li>DisposeExportedCPolyTree64</li>
+      <li>DisposeExportedCPolyTreeD</li>
+
+    </ul> </p>
+
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

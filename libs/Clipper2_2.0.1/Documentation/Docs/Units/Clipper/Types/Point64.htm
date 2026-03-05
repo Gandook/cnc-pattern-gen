@@ -1,0 +1,19 @@
+<html>
+<head>
+  <title>Point64</title><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">Point64</span>
+  </div><br><br>
+
+  <h1>Point64</h1>
+  <p class="Decl"><span class="Language">Delphi</span> TPoint64 = <b>record</b> X, Y: Int64; <b>end;</b></p>
+  <p class="Decl"><span class="Language">C++</span> <b>struct</b> Point64 { int64_t X; int64_t Y; };</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public struct</b> Point64 { <b>public</b> long X; { get; set; } <b>public</b> long Y; { get; set; } <b>...</b> };</p><br class="half">
+  <p> The <b>Point64</b> structure is used to represent a single vertex (or coordinate) in a series that together make a path or contour (see <a href="./Path64.htm">Path64</a>). Closed paths are usually referred to as polygons, and open paths are referred to as lines or polylines.<br><br> All coordinates are represented internally using <em>integers</em> as this is the only way to ensure <a href="https://en.wikipedia.org/wiki/Robust_geometric_computation" target="_blank"><b>numerical robustness</b></a>. While the library also accepts floating point coordinates (see <a href="./PointD.htm"><b>PointD</b></a>), these will be converted into integers internally (using user specified scaling).<br><br> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="Path64.htm">Path64</a>, <a href="PathD.htm">PathD</a>, <a href="Paths64.htm">Paths64</a>, <a href="PointD.htm">PointD</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

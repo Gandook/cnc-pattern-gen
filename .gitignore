@@ -1,0 +1,14 @@
+# CMake build directories
+cmake-build-*/
+build/
+out/
+.cmake/
+
+# IDE specific files
+.idea/
+
+# Generated G-code outputs
+output/
+*.nc
+*.cnc
+*.gcode

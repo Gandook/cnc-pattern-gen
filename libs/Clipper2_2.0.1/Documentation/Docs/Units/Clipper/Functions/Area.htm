@@ -1,0 +1,20 @@
+<html>
+<head>
+  <title>Area</title><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">Area</span>
+  </div><br><br>
+
+  <h1>Area</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>function</b> Area(<b>const</b> pts: <a href="../../Clipper/Types/Path64.htm">TPath64</a>): double;</p>
+  <p class="Decl"><span class="Language"> C++</span> <b>double</b> Area(<b>const</b> <a href="../../Clipper/Types/Path64.htm">Path64</a> &amp;poly);</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public static double</b> Area(<a href="../../Clipper/Types/Path64.htm">Path64</a> poly);</p>
+  <p class="Body">This function returns the area of the supplied polygon. It's assumed that the path is closed and does not self-intersect. Depending on the path's winding orientation, this value may be positive or negative. Assuming paths are displayed in a Cartesian plane (with X values increasing heading right and Y values increasing heading up) then clockwise winding will have negative areas and counter-clockwise winding have positive areas. Conversely, when paths are displayed where Y values increase heading down, then clockwise paths will have positive areas, and counter-clockwise paths will have negative areas.</p>
+  <p>  </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="IsPositive.htm">IsPositive</a>, <a href="../Types/Path64.htm">Path64</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<html>
+
+<head>
+
+  <title>MinkowskiSum</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">MinkowskiSum</span>
+  </div><br><br>
+
+  <h1>MinkowskiSum</h1>
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> MinkowskiSum(<b>const</b> pattern, path: TPath64; pathIsClosed: Boolean): TPaths64;</p>
+  <p class="Decl"><span class="Language">C++</span>Paths64 MinkowskiSum(<b>const</b> Path64& pattern, <b>const</b> Path64& path, <b>const</b> isClosed);</p>
+
+  <p class="Decl"><span class="Language">C#</span>Paths64 MinkowskiSum(<b>const</b> Path64& pattern, <b>const</b> Path64& path, <b>const</b> isClosed);</p>
+<br class="half">
+  <p> For an explanation of this function see <a href="https://en.wikipedia.org/wiki/Minkowski_addition">Minkowski Addition<b></b></a> at Wikipedia.<br><br> </p>
+  <p> 
+    <div class="pseudoTbl">
+      <div>C++ Example:
+      </div>
+
+      <pre class="brush: cpp;">
+  Path64 pattern = Ellipse(Point64(100,100), 30, 30);
+  Path64 path = MakePath({0,0, 200,0, 200,200, 0,200, 0,0});
+  Paths64 solution = MinkowskiSum(pattern, path, true);
+  
+  //draw solution
+
+      </pre>
+
+    </div> </p>
+  <p> 
+    <div class="pseudoTbl">
+      <div>C# Example:
+      </div>
+
+      <pre class="brush: csharp;">
+  Path64 pattern = Ellipse(new Point64(100,100), 30, 30);
+  Path64 path = Clipper.MakePath(new int[] { 0,0, 200,0, 200,200, 0,200, 0,0 });
+  Paths64 solution = Clipper.MinkowskiSum(pattern, path, true);
+    
+  //draw solution
+
+      </pre>
+
+    </div> </p>
+  <p> <img src="../../../../Images/MinkowskiSum.svg" alt="" border="0"> </p>
+  <p>  </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="MinkowskiDiff.htm">MinkowskiDiff</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

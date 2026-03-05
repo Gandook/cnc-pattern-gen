@@ -1,0 +1,27 @@
+<html>
+<head>
+  <title>EndType</title><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">EndType</span>
+  </div><br><br>
+
+  <h1>EndType</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>type</b> TEndType = (etPolygon, etJoined, etButt, etSquare, etRound);</p>
+  <p class="Decl"><span class="Language"> C++</span> <b>enum</b> EndType {Polygon, Joined, Butt, Square, Round};</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public enum</b> EndType {Polygon, Joined, Butt, Square, Round};</p><br class="half">
+  <p> The <b>EndType</b> enumerator is only needed when <a href="../../Clipper.Offset/_Body.htm"><b>offsetting</b></a> (inflating/shrinking). It isn't needed for polygon clipping.<br><br> <b>EndType</b> has 5 values: 
+    <ul>
+      <li><b>Polygon:</b> the path is treated as a polygon</li>
+      <li><b>Joined:</b> ends are joined and the path treated as a polyline</li>
+      <li><b>Square:</b> ends extend the offset amount while being <em>squared</em> off</li>
+      <li><b>Round:</b> ends extend the offset amount while being <em>rounded</em> off</li>
+      <li><b>Butt:</b> ends are squared off without any extension</li>
+    </ul> </p>
+  <p> With both <b>EndType.Polygon</b> and <b>EndType.Joined</b>, path closure will occur regardless of whether or not the first and last vertices in the path match.<br><br> <img src="../../../../Images/EndType_square.svg" alt="" border="0"> <img src="../../../../Images/EndType_round.svg" alt="" border="0"> <img src="../../../../Images/EndType_butt.svg" alt="" border="0"> <img src="../../../../Images/EndType_join.svg" alt="" border="0"> <img src="../../../../Images/EndType_polygon.svg" alt="" border="0"><br>  </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../Clipper.Offset/_Body.htm">Clipper.Offset</a>, <a href="../Functions/InflatePaths.htm">InflatePaths</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<html>
+<head>
+  <title>PolyPath64</title>
+  <meta name="Ancestor" content="PolyPathBase"><script type="text/javascript" src="../../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../../_Body.htm">Index</a><a class="ancestor" href="../../_Body.htm">Clipper.Engine</a><span class="active">PolyPath64</span>
+  </div><br><br>
+
+  <h1>PolyPath64</h1>
+  <h2>Ancestors</h2>
+  <div class="Hierarchy">PolyPathBase
+  </div><br><br>
+  <p> <b>PolyPath64</b> objects are contained inside <a href="../PolyTree64/_Body.htm"><b>PolyTree64</b></a>s and represents a single polygon contour. <b>PolyPath64</b>s can also contain children, and there's no limit to nesting. Each child's <a href="./Properties/Polygon.htm"><b>Polygon</b></a> will be inside its parent's <b>Polygon</b>.<br><br> </p>
+  <p> 
+    <div class="pseudoTbl">
+      <div>C++ Example:
+      </div>
+      <pre class="brush: cpp;">
+      PolyPath64 polypath;
+      //populate polypath in a clipping function then ...
+      
+      for (auto child in polypath)
+        //do something with child, or ...
+        
+      for (size_t i = 0; i &lt; polypath.Count(); ++i)
+        //do something else with polypath[i]
+      </pre>
+    </div> </p>
+  <p> 
+    <div class="pseudoTbl">
+      <div>C# Example:
+      </div>
+      <pre class="brush: csharp;">
+      PolyPath64 polypath = new PolyPath64();
+      //populate polypath in a clipping function then ...
+      
+      foreach (PolyPath64 child in polypath)
+        //do something with child, or ...
+        
+      for (int i = 0; i &lt; polypath.Count; i++)
+        //do something else with polypath[i]
+      </pre>
+    </div> </p>
+  <p>  </p>
+  <h2 id="Auto-Reference">Reference</h2>
+  <p>
+    <table class="autoTbl">
+      <tr>
+        <th>Methods</th>
+        <th style="width: 100%;">Properties</th>
+      </tr>
+      <tr>
+        <td><a href="Functions/Clear.htm">Clear</a>
+        </td>
+        <td><a href="Properties/Child.htm">Child</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+        </td>
+        <td><a href="Properties/Count.htm">Count</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+        </td>
+        <td><a href="Properties/IsHole.htm">IsHole</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+        </td>
+        <td><a href="Properties/Level.htm">Level</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+        </td>
+        <td><a href="Properties/Polygon.htm">Polygon</a>
+        </td>
+      </tr>
+    </table></p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../PolyPathD/_Body.htm">PolyPathD</a>, <a href="../PolyTree64/_Body.htm">PolyTree64</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

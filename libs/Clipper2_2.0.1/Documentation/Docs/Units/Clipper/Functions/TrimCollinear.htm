@@ -1,0 +1,34 @@
+<html>
+
+<head>
+
+  <title>TrimCollinear</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">TrimCollinear</span>
+  </div><br><br>
+
+  <h1>TrimCollinear</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>function</b> TrimCollinear(<b>const</b> p: TPath64; isOpenPath: Boolean = false): TPath64;</p>
+
+  <p class="Decl"><span class="Language">Delphi</span> <b>function</b> TrimCollinear(<b>const</b> p: TPathD; precision: integer; isOpenPath: Boolean = false): TPathD;</p><br class="half">
+  <p class="Decl"><span class="Language">C++</span> <b>inline</b> Path64 TrimCollinear(<b>const</b> Path64& p, bool is_open_path = false);</p>
+
+  <p class="Decl"><span class="Language">C++</span> <b>inline</b> PathD TrimCollinear(<b>const</b> PathD& p, int precision, bool is_open_path = false);</p><br class="half">
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public static</b> Path64 TrimCollinear(Path64 path, bool is_open = false);</p>
+
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public static</b> PathD TrimCollinear(PathD path, int precision bool, is_open = false);</p><br class="half">
+
+  <p> This function removes the vertices between adjacent collinear segments. It will also remove duplicate vertices (adjacent vertices with identical coordinates).<br><br> With floating point paths, the <span class="monobold2">precision</span> parameter indicates the decimal precision that's required when determining collinearity.<br><br> Note: While duplicate vertices will be removed automatically from clipping solutions, collinear edges will not unless the <b>Clipper</b> object's <b>PreserveCollinear</b> property had been disabled. </p>
+
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../Clipper.Engine/Classes/Clipper64/Properties/PreserveCollinear.htm">Clipper64.PreserveCollinear</a>, <a href="../../Clipper.Engine/Classes/ClipperD/Properties/PreserveCollinear.htm">ClipperD.PreserveCollinear</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

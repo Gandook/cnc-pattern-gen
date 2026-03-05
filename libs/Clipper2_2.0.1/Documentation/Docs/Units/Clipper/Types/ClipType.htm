@@ -1,0 +1,32 @@
+<html>
+<head>
+  <title>ClipType</title><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">ClipType</span>
+  </div><br><br>
+
+  <h1>ClipType</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>type</b> TClipType = (ctIntersection, ctUnion, ctDifference, ctXor);</p>
+  <p class="Decl"><span class="Language">C++</span> <b>enum </b>ClipType { Intersection, Union, Difference, Xor };</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public enum</b> ClipType { Intersection, Union, Difference, Xor };</p><br class="half">
+  <p> There are four boolean operations: 
+    <ul style="margin-bottom: 0;">
+      <li>AND (intersection) - regions covered by both subject and clip polygons</li>
+      <li>OR (union) - regions covered by subject or clip polygons, or both polygons</li>
+      <li>NOT (difference) - regions covered by subject, but not clip polygons</li>
+      <li style="margin-bottom:0;">XOR (exclusive or) - regions covered by subject or clip polygons, but not both</li>
+    </ul> </p>
+  <p style="padding:0; margin-top: 0 margin-bottom: 0;"> Of these four operations, only <span class="monobold">difference</span> is <a href="https://en.wikipedia.org/wiki/Commutative_property" target="_blank">non-commutative</a>. This means that <span class="monobold">subject</span> and <span class="monobold">clip</span> paths are interchangeable <i>except</i> when performing difference operations (and as long as subject paths are closed).<br> <img src="../../../../Images/clip.svg" style="float:right"> <img src="../../../../Images/clip_intersect.svg" style="clear: both;"> <img src="../../../../Images/clip_union.svg"> <img src="../../../../Images/clip_difference.svg"> <img src="../../../../Images/clip_xor.svg"> </p>
+  <p style="padding:0; margin-bottom:0;"> All polygon clipping is performed with a <a href="../../Clipper.Engine/Classes/Clipper64/_Body.htm">Clipper</a> object with the specific boolean operation indicated by the <em>ClipType</em> parameter passed in its <a href="../../Clipper.Engine/Classes/Clipper64/Functions/Execute.htm">Execute</a> method.<br><br> With regard to <b>open</b> paths (polylines), clipping rules generally match those of closed paths (polygons).<br> However, when there are both polyline and polygon subjects, the following clipping rules apply: </p>
+  <ul>
+    <li>union operations - polylines will be clipped by <b>any</b> overlapping polygons so that only non-overlapped portions will be returned in the solution, together with solution polygons</li>
+    <li>intersection, difference and xor operations - polylines will be clipped by 'clip' polygons, and there will be not interaction between polylines and any subject polygons.</li>
+  </ul>
+  <p> Example of clipping behaviour when mixing polyline and polygon subjects:<br> <img src="../../../../Images/open_clipping1.svg">&nbsp; <img src="../../../../Images/open_clipping2.svg">&nbsp; <img src="../../../../Images/open_clipping3.svg"> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../../Overview.htm">Overview</a>, <a href="../../Clipper.Engine/Classes/Clipper64/_Body.htm">Clipper64</a>, <a href="../../Clipper.Engine/Classes/Clipper64/Functions/Execute.htm">Clipper64.Execute</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

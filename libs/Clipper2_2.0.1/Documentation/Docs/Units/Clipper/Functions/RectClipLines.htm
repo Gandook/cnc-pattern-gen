@@ -1,0 +1,38 @@
+<html>
+
+<head>
+
+  <title>RectClipLines</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">RectClipLines</span>
+  </div><br><br>
+
+  <h1>RectClipLines</h1>
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> RectClipLines64(<b>const</b> rect: TRect64; <b>const</b> subjects: TPaths64): TPathsD;</p>
+
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> RectClipLinesD(<b>const</b> rect: TRectD; <b>const</b> subjects: TPathsD): TPathsD;</p>
+<br class="half">
+  <p class="Decl"><span class="Language"> C++</span>Paths64 RectClipLines64(<b>const</b> <a href="../Types/Rect64.htm"><b>Rect64</b></a> rect, <b>const</b> Paths64& subjects);</p>
+
+  <p class="Decl"><span class="Language"> C++</span>PathsD RectClipLinesD(<b>const</b> <a href="../Types/RectD.htm"><b>RectD</b></a> rect, <b>const</b> PathsD& subjects);</p>
+<br class="half">
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> <a href="../Types/Paths64.htm"><b>Paths64</b></a> RectClipLines64(Rect64 rect, Paths64 subjects);</p>
+
+  <p class="Decl"><span class="Language">C#&nbsp;</span><b>public static</b> <a href="../Types/PathsD.htm"><b>PathsD</b></a> RectClipLinesD(RectD rect, PathsD subjects);</p>
+<br class="half">
+  <p><b>RectClipLines64</b> and <b>RectClipLinesD</b> <em>intersect</em> open subject paths (polylines) with the specified <em>rectangular</em> clipping region.<br><br> These functions are <em>extremely fast</em> when compared to the Library's general purpose polygon clipper. Where the general purpose <a href="./Intersect.htm"><b>Intersect</b></a> function has roughly <b>O(n&sup3;)</b> performance, <b>RectClipLines</b> has <b>O(n)</b> performance.<br><br> </p><br>
+
+  <p class="Body"> <img src="../../../../Images/RectClipLines.svg" alt="" width="310" height="314" border="0"> </p>
+  <p>  </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="Intersect.htm">Intersect</a>, <a href="RectClip.htm">RectClip</a>, <a href="../Types/Paths64.htm">Paths64</a>, <a href="../Types/PathsD.htm">PathsD</a>, <a href="../Types/Rect64.htm">Rect64</a>, <a href="../Types/RectD.htm">RectD</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

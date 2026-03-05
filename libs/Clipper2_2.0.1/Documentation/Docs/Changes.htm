@@ -1,0 +1,27 @@
+<html>
+<head>
+  <title>Changes</title><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../Menu/menu.js"></script><script type="text/javascript" src="../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF" onload="OnLoadEvent()">
+  <div class="menu" id="menu" onmouseleave="OnMouseLeaveEvent()"><a class="ancestor" href="_Body.htm">Index</a><a href="./Overview.htm">Overview</a><span class="submenu_owner" onmouseover="onSubmenuPopup(this)"><span class="submenu_heading">Units</span>
+      <div class="submenu_background"><a href="./Units/Clipper/_Body.htm">Clipper</a><a href="./Units/Clipper.Core/_Body.htm">Clipper.Core</a><a href="./Units/Clipper.Engine/_Body.htm">Clipper.Engine</a><a href="./Units/Clipper.Export/_Body.htm">Clipper.Export</a><a href="./Units/Clipper.Minkowski/_Body.htm">Clipper.Minkowski</a><a href="./Units/Clipper.Offset/_Body.htm">Clipper.Offset</a><a href="./Units/Clipper.RectClip/_Body.htm">Clipper.RectClip</a><a href="./Units/Clipper.Triangulation/_Body.htm">Clipper.Triangulation</a>
+      </div></span><a href="./Robustness.htm">Robustness</a><a href="./USINGZ.htm">USINGZ</a><a href="./FAQ.htm">FAQ</a><a href="./Trigonometry.htm">Trigonometry</a><a class="icon_container" id="icon_container" href="javascript:void(0)" onclick="hamburger()"><img id="menu_icon" src="../Menu/hamburger.svg"></a>
+  </div><br><br>
+
+  <h1>Changes</h1>
+  <p> <b>Clipper2</b> is a major update of my <a href="https://sourceforge.net/projects/polyclipping/" target="_blank">original Clipper library</a> which I'm now calling Clipper1. Clipper1 was written 15 years ago and, while it still works very well, Clipper2 is better in just about every way: 
+    <ul>
+      <li>The code is cleaner and faster</li>
+      <li>Clipper2 is easier to use with <a href="./Units/Clipper/_Body.htm">simple functions</a> that handle all common uses</li>
+      <li><a href="./Units/Clipper/Types/PointD.htm">Floating point coordinates</a> no longer need to be converted to integers before passing them into the library</li>
+      <li>And <a href="./Robustness.htm">micro self-intersections</a> and polygons with touching edges are now rarely seen in solutions</li>
+    </ul> </p>
+  <p>
+    <h2>Benchmark comparison of Clipper1 and Clipper2 performance</h2></p>
+  <p> Intersect 2 randomly generated self-intersecting polygons with a specified edge count using NonZero filling, with width 800 &amp; height 600.<br> Tests were performed on PC with 64bit Windows OS, Intel i7 Quad core CPU, 16GB RAM<br><br> <img src="../Images/performance.svg"><br> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="Robustness.htm">Robustness</a>, <a href="Units/Clipper/_Body.htm">Clipper</a>, <a href="Units/Clipper/Types/PointD.htm">PointD</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

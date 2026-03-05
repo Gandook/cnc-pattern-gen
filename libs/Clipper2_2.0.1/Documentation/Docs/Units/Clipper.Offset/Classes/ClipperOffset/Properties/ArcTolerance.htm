@@ -1,0 +1,19 @@
+<html>
+<head>
+  <title>ArcTolerance</title><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../../../_Body.htm">Index</a><a class="ancestor" href="../../../_Body.htm">Clipper.Offset</a><a class="ancestor" href="../_Body.htm">ClipperOffset</a><span class="active">ArcTolerance</span>
+  </div><br><br>
+
+  <h1>ClipperOffset.ArcTolerance</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>property</b> ArcTolerance: double; <span class="Comment">//read and write</span></p>
+  <p class="Decl"><span class="Language"> C++</span> <b>double</b> ArcTolerance;</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public double</b> ArcTolerance {get; set;}</p><br class="half">
+  <p> <a>ArcTolerance</a> is only relevant when offsetting with <a href="../../../../Clipper/Types/JoinType.htm"><b>JoinType</b></a>.Round and / or <a href="../../../../Clipper/Types/EndType.htm"><b>EndType</b></a>.Round (see <a href="../Functions/AddPath.htm"><b>ClipperOffset.AddPath</b></a> and <a href="../Functions/AddPaths.htm"><b>ClipperOffset.AddPaths</b></a>).<br><br> The <b>Clipper2 library</b> approximates arcs by using series of relatively short straight line segments (see <a href="../../../../../Trigonometry.htm"><b>Trigonometry</b></a>). And logically, shorter line segments will produce better arc approximations. But very short segments can degrade performance, usually with little or no discernable improvement in curve quality. Very short segments can even detract from curve quality, due to the effects of integer rounding.<br><br> Arc tolerance is user defined since there isn't an optimal number of line segments for any given arc radius (ie that perfectly balances curve approximation with performance). Nevertheless, when the user doesn't define an arc tolerance and uses the default value (0.0), a 'default' arc tolerance is calculated (see below) that generally produces visually smooth arc approximations, while avoiding excessively small segment lengths.<br><br> The default ArcTolerance is: offset_radius / 500.<br><br> <span class="maroon">When changing ArcTolerance to a value &gt; 0, it needs to be a sensible fraction of the offset delta for the reasons given above.</span> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../../../../Trigonometry.htm">Trigonometry</a>, <a href="../Functions/AddPath.htm">AddPath</a>, <a href="../Functions/AddPaths.htm">AddPaths</a>, <a href="../../../../Clipper/Types/EndType.htm">EndType</a>, <a href="../../../../Clipper/Types/JoinType.htm">JoinType</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

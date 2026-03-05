@@ -1,0 +1,57 @@
+<html>
+
+<head>
+
+  <title>MakePath</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">MakePath</span>
+  </div><br><br>
+
+  <h1>MakePath</h1>
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> MakePath(<b>const</b> ints: TArrayOfInteger): TPath64;</p>
+
+  <p class="Decl"><span class="Language">Delphi</span><b>function</b> MakePath(<b>const</b> dbls: TArrayOfDouble): TPathD;</p>
+<br class="half">
+  <p class="Decl"><span class="Language"> C++</span>Path64 MakePath(<b>const</b> T(&list)[N]);</p>
+
+  <p class="Decl"><span class="Language"> C++</span>PathD MakePathD(<b>const</b> T(&list)[N]);</p>
+<br class="half">
+  <p class="Decl"><span class="Language"> C#&nbsp;</span><b>public static</b> Path64 MakePath(<b>long</b>[] arr);</p>
+
+  <p class="Decl"><span class="Language"> C#&nbsp;</span><b>public static</b> PathD MakePath(<b>double</b>[] arr);</p><br>
+  <div class="pseudoTbl">
+    <div>C++ Example:
+    </div>
+    <pre class="brush: cpp;">
+    Path64 path1 = Clipper2Lib::MakePath({10,10, 100,10, 100,100, 10,100});
+  
+    </pre>
+  </div>
+  <div class="pseudoTbl">
+    <div>C# Example:
+    </div>
+    <pre class="brush: cpp;">    
+    Path64 path = Clipper.MakePath(new int[] {10,10, 100,10, 100,100, 10,100}));
+  
+    </pre>
+  </div>
+  <div class="pseudoTbl">
+    <div>Delphi Example:
+    </div>
+    <pre class="brush: cpp;">    
+  var TPath64;
+  ...
+    path = MakePath([10,10, 100,10, 100,100, 10,100]);
+  
+    </pre>
+  </div>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+
+</html>

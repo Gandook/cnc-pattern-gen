@@ -1,0 +1,64 @@
+<html>
+<head>
+  <title>Execute</title><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../../../_Body.htm">Index</a><a class="ancestor" href="../../../_Body.htm">Clipper.Offset</a><a class="ancestor" href="../_Body.htm">ClipperOffset</a><span class="active">Execute</span>
+  </div><br><br>
+
+  <h1>ClipperOffset.Execute</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>procedure</b> Execute(delta: double; <b>out</b> solution: TPaths64); <b>overload</b>;</p>
+  <p class="Decl"><span class="Language">Delphi</span> <b>procedure</b> Execute(delta: double; polytree: TPolyTree64); <b>overload</b>;</p><br class="half">
+  <p class="Decl"><span class="Language"> C++</span> void Execute(double delta, Paths64&amp; paths);</p>
+  <p class="Decl"><span class="Language"> C++</span> void Execute(double delta, PolyTree64&amp; polytree);</p><br class="half">
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public void</b> Execute(double delta, Paths64 paths);</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public void</b> Execute(double delta, PolyTree64 polytree);</p>
+  <p> With closed paths (polygons), a positive <span class="monobold2">delta</span> specifies how much outer polygon contours will expand and how much inner "hole" contours will contract (and the converse with negative deltas).<br><br> With open paths (polylines) including <a href="../../../../Clipper/Types/EndType.htm"><b>EndType.Joined</b></a>, <span class="monobold2">delta</span> specifies the <b>width</b> of the inflated line.<br><br> <span class="monobold">Execute</span> can also be called multiple times (using different deltas).</p>
+  <p> 
+    <div class="pseudoTbl">
+      <pre class="brush: cpp;">
+#include "clipper2/clipper.h"  
+...
+using namespace Clipper2Lib;
+
+int main()
+{
+  Paths64 subjects, solution;
+  subjects.push_back(MakePath({100,100, 1500,100, 100,1500, 1500,1500}));
+  ClipperOffset co;
+  co.AddPaths(subjects, JoinType::Miter, EndType::Square);
+  co.Execute(200, solution);
+  //draw polyline and inflated solution
+}
+      </pre>
+    </div> </p>
+  <p class="Body"> <img src="../../../../../../Images/offset2.svg" alt="" width="310" height="314" border="0"> </p>
+  <p> 
+    <div class="pseudoTbl">
+      <pre class="brush: cpp;">
+#include "clipper2/clipper.h"  
+...
+using namespace Clipper2Lib;
+
+int main()
+{
+  Paths64 subjects, solution;
+  // add outer polygon contour
+  subjects.push_back(Ellipse(Rect64(100, 100, 1500, 1500)));
+  // add inner "hole" contour (note reversed orientation)
+  subjects.push_back(Ellipse(Rect64(400, 400, 1200, 1200)));
+  std::reverse(subjects[0].begin(), subjects[0].end());
+  ClipperOffset co;
+  co.AddPaths(subjects, JoinType::Round, EndType::Polygon);
+  co.Execute(100, solution);
+  //draw polygon and inflated solution
+}
+      </pre>
+    </div> </p>
+  <p class="Body"> <img src="../../../../../../Images/offset1.svg" alt="" width="310" height="314" border="0"> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../../../Clipper/Functions/InflatePaths.htm">InflatePaths</a>, <a href="../../../../Clipper/Types/EndType.htm">EndType</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<html>
+<head>
+  <title>JoinType</title><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../../../../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../../../../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../../../../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../../../../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../../../../Menu/menu.js"></script><script type="text/javascript" src="../../../../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF">
+  <div class="menu" id="menu"><a class="ancestor" href="../../../_Body.htm">Index</a><a class="ancestor" href="../_Body.htm">Clipper</a><span class="active">JoinType</span>
+  </div><br><br>
+
+  <h1>JoinType</h1>
+  <p class="Decl"><span class="Language">Delphi</span> <b>type</b> TJoinType = (jtMiter, jtBevel, jtSquare, jtRound);</p>
+  <p class="Decl"><span class="Language"> C++</span> <b>enum</b> JoinType {Miter, Bevel, Square, Round};</p>
+  <p class="Decl"><span class="Language">C#&nbsp;</span> <b>public enum</b> JoinType {Miter, Bevel, Square, Round};</p><br class="half">
+  <p> The <b>JoinType</b> enumeration is only needed when <a href="../../Clipper.Offset/_Body.htm"><b>offsetting</b></a> (inflating/shrinking). It isn't needed for polygon clipping. It specifies how to manage offsetting at convex angled joins. Concave joins will always be offset with a mitered join. <br><br> When adding paths to a <a href="../../Clipper.Offset/Classes/ClipperOffset/_Body.htm">ClipperOffset</a> object via the <a href="../../Clipper.Offset/Classes/ClipperOffset/Functions/AddPaths.htm">AddPaths</a> method, the <span class="monobold2">JoinType</span> parameter must specify one of the following types - Miter, Square, Bevel or Round.<br><br> <img src="../../../../Images/JoinType_miter.svg"> <img src="../../../../Images/JoinType_square.svg"> <img src="../../../../Images/JoinType_bevel.svg"> <img src="../../../../Images/JoinType_round.svg"> 
+    <p align="center" class="Smaller" style="color: black;"> Note: the inner angle at vertex A is more acute than the one at B and the mitered offset would exceed the specified 'miter limit' (default = 2). </p> 
+    <ul>
+      <li><b>JoinType.Miter</b>: Edges are first offset a specified distance away from and parallel to their original (ie starting) edge positions. These offset edges are then extended to points where they intersect with adjacent edge offsets. However a limit must be imposed on how far mitered vertices can be from their original positions to avoid very convex joins producing unreasonably long and narrow <a href="../../Clipper.Offset/Classes/ClipperOffset/Properties/MiterLimit.htm"><b>spikes</b></a>). To avoid unsightly spikes, joins will be 'squared' wherever distances between original vertices and their calculated offsets exceeds a specified value (expressed as a ratio relative to the offset distance).<br></li>
+      <li><b>JoinType.Square</b>: Convex joins will be truncated using a 'squaring' edge. And the mid-points of these squaring edges will be exactly the offset distance away from their original (or starting) vertices.</li>
+      <li><b>JoinType.Bevel</b>: Bevelled joins are similar to 'squared' joins except that squaring won't occur at a fixed distance. While bevelled joins may not be as pretty as squared joins, bevelling is much easier (ie faster) than squaring. And perhaps this is why bevelling rather than squaring is preferred in numerous graphics display formats (including <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-linejoin" target="_blank">SVG</a> and <a href="https://helpx.adobe.com/indesign/using/applying-line-stroke-settings.html" target="_blank">PDF</a> document formats).</li>
+      <li><b>JoinType.Round</b>: Rounding is applied to all convex joins with the arc radius being the offset distance, and the original join vertex the arc center.<br></li>
+    </ul> </p>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="../../Clipper.Offset/_Body.htm">Clipper.Offset</a>, <a href="../../Clipper.Offset/Classes/ClipperOffset/_Body.htm">ClipperOffset</a>, <a href="../../Clipper.Offset/Classes/ClipperOffset/Functions/AddPaths.htm">ClipperOffset.AddPaths</a>, <a href="../../Clipper.Offset/Classes/ClipperOffset/Properties/MiterLimit.htm">ClipperOffset.MiterLimit</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>

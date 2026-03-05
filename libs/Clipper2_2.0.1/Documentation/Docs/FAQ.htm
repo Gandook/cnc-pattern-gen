@@ -1,0 +1,33 @@
+<html>
+<head>
+  <title>FAQ</title><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shCore.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushDelphi.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushCpp.js"></script><script type="text/javascript" src="../CodeScripts/SyntaxHighlighter/scripts/shBrushCSharp.js"></script><link rel="stylesheet" type="text/css" href="../Styles/default.css"/><link rel="stylesheet" type="text/css" href="../Menu/menu.css"/><link rel="stylesheet" type="text/css" href="../CodeScripts/SyntaxHighlighter/styles/shCoreDefault.css"/><link rel="stylesheet" type="text/css" href="../CodeScripts/SyntaxHighlighter/styles/shThemeDefault.css"/><meta name="viewport" content="width=device-width, initial-scale=1.0"><script type="text/javascript" src="../Menu/menu.js"></script><script type="text/javascript" src="../CodeScripts/bootstrap.js"></script>
+</head>
+<body bgcolor="#FFFFFF" onload="OnLoadEvent()">
+  <div class="menu" id="menu" onmouseleave="OnMouseLeaveEvent()"><a class="ancestor" href="_Body.htm">Index</a><a href="./Overview.htm">Overview</a><span class="submenu_owner" onmouseover="onSubmenuPopup(this)"><span class="submenu_heading">Units</span>
+      <div class="submenu_background"><a href="./Units/Clipper/_Body.htm">Clipper</a><a href="./Units/Clipper.Core/_Body.htm">Clipper.Core</a><a href="./Units/Clipper.Engine/_Body.htm">Clipper.Engine</a><a href="./Units/Clipper.Export/_Body.htm">Clipper.Export</a><a href="./Units/Clipper.Minkowski/_Body.htm">Clipper.Minkowski</a><a href="./Units/Clipper.Offset/_Body.htm">Clipper.Offset</a><a href="./Units/Clipper.RectClip/_Body.htm">Clipper.RectClip</a><a href="./Units/Clipper.Triangulation/_Body.htm">Clipper.Triangulation</a>
+      </div></span><a href="./Robustness.htm">Robustness</a><a href="./USINGZ.htm">USINGZ</a><span class="active">FAQ</span><a href="./Trigonometry.htm">Trigonometry</a><a class="icon_container" id="icon_container" href="javascript:void(0)" onclick="hamburger()"><img id="menu_icon" src="../Menu/hamburger.svg"></a>
+  </div><br><br>
+
+  <h1>FAQ</h1>
+  <p class="Decl">Can I use floating point coordinates with Clipper?</p>
+  <p>Yes you can. The Clipper Library has two classes which perform clipping operations - <a href="./Units/Clipper.Engine/Classes/Clipper64/_Body.htm"><b>Clipper64</b></a> and <a href="./Units/Clipper.Engine/Classes/ClipperD/_Body.htm"><b>ClipperD</b></a>. The former class accepts <span class="monobold">Int64</span> coordinates, whereas the latter class accepts <span class="monobold">double</span> coordinates.<br><br> </p>
+  <p class="Decl">If I have a choice, does it make any difference whether I use integer or floating point coordinates when doing clipping operations?</p>
+  <p>Yes there will be a small difference. The Clipper Library uses integer coordinates internally in order to preserve <a href="https://en.wikipedia.org/wiki/Robust_geometric_computation" target="_blank"><b>numerical robustness</b></a>, so floating point coordinates will be converted to and from integers before and after clipping respectively. By using integer coordinates you'll avoid the small overhead of these conversions.<br><br> </p>
+  <p class="Decl">How does Clipper handle polygons with holes?</p>
+  <p>Polygon regions are defined by associating specific <a href="./Units/Clipper/Types/FillRule.htm"><b>fill rule</b></a>s with <a href="./Overview.htm#paths"><b>paths</b></a>. Inner paths, that outline holes, generally wind in the opposite direction to outer paths.<br><br> </p>
+  <p class="Decl">Sometimes polygons in solutions share a common edge.<br>Are these a bugs?</p>
+  <p> No, though this should be fairly uncommon. (See notes on touching polygons <a href="./Overview.htm#touching"><b>here</b></a>.)<br><br> </p>
+  <p class="Decl">I have lots of polygons that I want to 'union'. Can I do this in one operation?</p>
+  <p> Yes, see <a href="./Units/Clipper/Functions/Union.htm"><b>Union</b></a>. <br><br> </p>
+  <p class="Decl"> The polygons produced by <a href="./Units/Clipper/Functions/InflatePaths.htm">InflatePaths</a> and / or <a href="./Units/Clipper.Offset/Classes/ClipperOffset/_Body.htm">ClipperOffset</a> have tiny artefacts?<br>Are these bugs?</p>
+  <p> <img src="../Images/kangaroo_small.png" width="292" height="292" alt="" align="right"> No. Sometimes very small segments in offset paths are at unexpected angles due to integer rounding. When these offset paths are themselves offset several times, this can exaggerate these angled segments. So perhaps the best way to remove these tiny artefacts is by using the library's <a href="./Units/Clipper/Functions/SimplifyPaths.htm">SimplifyPaths</a> function. <br><br> </p>
+  <p class="Decl">Is there an easy way to reverse polygon orientations?</p>
+  <p> Yes, see <a href="./Units/Clipper/Functions/ReversePath.htm">ReversePath</a>, <a href="./Units/Clipper.Engine/Classes/Clipper64/Properties/ReverseSolution.htm">Clipper64.ReverseSolution</a> and <a href="./Units/Clipper.Offset/Classes/ClipperOffset/Properties/ReverseSolution.htm">ClipperOffset.ReverseSolution</a> <br><br> </p>
+  <div style="clear:both">&nbsp;
+  </div>
+  <h2 id="Auto-SeeAlso">See Also</h2>
+  <p class="Body"><a href="Overview.htm">Overview</a>, <a href="Units/Clipper.Engine/Classes/Clipper64/_Body.htm">Clipper64</a>, <a href="Units/Clipper.Engine/Classes/Clipper64/Properties/ReverseSolution.htm">Clipper64.ReverseSolution</a>, <a href="Units/Clipper.Engine/Classes/ClipperD/_Body.htm">ClipperD</a>, <a href="Units/Clipper.Offset/Classes/ClipperOffset/_Body.htm">ClipperOffset</a>, <a href="Units/Clipper.Offset/Classes/ClipperOffset/Properties/ReverseSolution.htm">ClipperOffset.ReverseSolution</a>, <a href="Units/Clipper/Functions/InflatePaths.htm">InflatePaths</a>, <a href="Units/Clipper/Functions/ReversePath.htm">ReversePath</a>, <a href="Units/Clipper/Functions/SimplifyPaths.htm">SimplifyPaths</a>, <a href="Units/Clipper/Functions/Union.htm">Union</a>, <a href="Units/Clipper/Types/FillRule.htm">FillRule</a></p>
+  <p class="Copyright" id="auto"> <br><br> Copyright &#169; 2010-2024 Angus Johnson &#160; - &#160; Clipper2 2.0.0 &#160; - &#160; Help file built on 17 Dec 2025<br><br> </p>
+
+</body>
+</html>
